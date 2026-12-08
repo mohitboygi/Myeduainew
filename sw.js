@@ -1,4 +1,4 @@
-const CACHE = "myedu-v1";
+const CACHE = "myedu-v2";
 self.addEventListener("install", (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["/", "/icon-192.png"])).catch(() => {}));
